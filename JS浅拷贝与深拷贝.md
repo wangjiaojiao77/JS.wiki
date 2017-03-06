@@ -9,7 +9,7 @@ var obj = {
 var obj2 = obj;
 obj2['c'] = 5;
 console.log(obj);//Object {name: "wsscat", age: 0, c: 5}
-console.log(obj2);////Object {name: "wsscat", age: 0, c: 5}
+console.log(obj2);//Object {name: "wsscat", age: 0, c: 5}
 ```
 
 
