@@ -14,7 +14,7 @@ console.log(obj2);//Object {name: "wsscat", age: 0, c: 5}
 
 
 ## 2、深拷贝
-解决上面的办法有下面4种：
+解决上面的办法有4种：
 ### （1）slice
 
 
